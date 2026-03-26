@@ -1,0 +1,460 @@
+/* ============================================
+   REVOLT CAROUSEL — Main Styles
+   ============================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;500;600&display=swap");
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: #0a0a0a;
+  overflow: hidden;
+  cursor: none;
+  font-family: "Inter", sans-serif;
+  user-select: none;
+}
+
+/* ---- Background Grid ---- */
+.gridBg {
+  position: absolute;
+  inset: -40px;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  opacity: 0.7;
+  /* Slight perspective grid */
+  transform: perspective(600px) rotateX(20deg) scale(1.5);
+  transform-origin: center 80%;
+}
+
+/* ---- Ambient glow ---- */
+.ambientGlow {
+  position: absolute;
+  inset: -30%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ============================================
+   TEXT LAYERS (Sandwich technique)
+   ============================================ */
+
+/* LAYER 1 — Filled text, behind models */
+.textLayerBack {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.filledText {
+  font-family: "Syncopate", "Impact", sans-serif;
+  font-size: clamp(5rem, 14vw, 18rem);
+  font-weight: 700;
+  color: var(--accent, #c0392b);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 0.9;
+  white-space: nowrap;
+  opacity: 0.95;
+}
+
+/* LAYER 2 — Models */
+.modelsLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.modelsRow {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.modelWrapper {
+  position: absolute;
+  bottom: 0;
+  width: 28%;
+  height: 92%;
+}
+
+.modelLeft {
+  left: 2%;
+}
+
+.modelCenter {
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  width: 30%;
+  height: 98%;
+}
+
+.modelRight {
+  right: 2%;
+}
+
+.modelInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.modelImage {
+  object-fit: contain;
+  object-position: bottom center;
+  filter: brightness(1.05) contrast(1.1);
+}
+
+/* LAYER 3 — Outlined text, in front of models */
+.textLayerFront {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.outlinedText {
+  font-family: "Syncopate", "Impact", sans-serif;
+  font-size: clamp(5rem, 14vw, 18rem);
+  font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--accent, #c0392b);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 0.9;
+  white-space: nowrap;
+  filter: drop-shadow(0 0 15px var(--accent, rgba(192, 57, 43, 0.2)));
+}
+
+/* ============================================
+   SUBTITLE
+   ============================================ */
+.subtitleLayer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 18%;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.85rem;
+  text-align: center;
+  line-height: 1.9;
+  letter-spacing: 0.04em;
+  font-weight: 300;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 48px;
+}
+
+.navLeft,
+.navRight {
+  display: flex;
+  gap: 32px;
+}
+
+.navLink {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  transition: color 0.3s ease;
+  cursor: none;
+}
+
+.navLink:hover {
+  color: rgba(255, 255, 255, 1);
+}
+
+.logo {
+  background: rgba(20, 20, 20, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 12px 36px;
+  clip-path: polygon(8% 0%, 92% 0%, 100% 100%, 0% 100%);
+}
+
+.logoText {
+  font-family: "Syncopate", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.25em;
+}
+
+/* ============================================
+   SIDE NAVIGATION
+   ============================================ */
+.sideNav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: none;
+  border: none;
+  cursor: none;
+  padding: 20px 12px;
+}
+
+.sideNavLeft {
+  left: 16px;
+}
+
+.sideNavRight {
+  right: 16px;
+}
+
+.sideNavText {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.65rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.sideNav:hover .sideNavText {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* ============================================
+   BOTTOM BAR
+   ============================================ */
+.bottomBar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 48px;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 24px;
+}
+
+.socialLink {
+  color: rgba(255, 255, 255, 0.35);
+  text-decoration: none;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  cursor: none;
+}
+
+.socialLink:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.ctaButton {
+  padding: 14px 36px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  cursor: none;
+  font-family: "Inter", sans-serif;
+  transition:
+    border-color 0.4s ease,
+    color 0.3s ease;
+}
+
+.ctaButton:hover {
+  color: #fff;
+}
+
+.year {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  font-weight: 400;
+}
+
+/* ============================================
+   SLIDE INDICATORS
+   ============================================ */
+.indicators {
+  position: absolute;
+  bottom: 70px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+}
+
+.indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  cursor: none;
+  padding: 0;
+  transition:
+    background 0.4s ease,
+    transform 0.3s ease;
+}
+
+.indicatorActive {
+  background: var(--accent, #c0392b);
+  transform: scale(1.3);
+  box-shadow: 0 0 12px var(--accent, rgba(192, 57, 43, 0.5));
+}
+
+/* ============================================
+   CORNER FRAMES
+   ============================================ */
+.corner {
+  position: absolute;
+  width: 35px;
+  height: 35px;
+  z-index: 6;
+  opacity: 0.2;
+}
+
+.cornerTL {
+  top: 20px;
+  left: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.cornerTR {
+  top: 20px;
+  right: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+  border-right: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.cornerBL {
+  bottom: 65px;
+  left: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.cornerBR {
+  bottom: 65px;
+  right: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  border-right: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 16px 24px;
+  }
+
+  .bottomBar {
+    padding: 16px 24px;
+  }
+
+  .modelWrapper {
+    width: 32%;
+  }
+
+  .modelCenter {
+    width: 34%;
+  }
+
+  .outlinedText,
+  .filledText {
+    font-size: clamp(3.5rem, 12vw, 14rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .navLeft,
+  .navRight {
+    display: none;
+  }
+
+  .header {
+    justify-content: center;
+  }
+
+  .outlinedText {
+    -webkit-text-stroke-width: 1.5px;
+  }
+
+  .modelWrapper {
+    width: 35%;
+    height: 75%;
+  }
+
+  .modelCenter {
+    width: 38%;
+    height: 80%;
+  }
+
+  .sideNavLeft {
+    left: 4px;
+  }
+
+  .sideNavRight {
+    right: 4px;
+  }
+
+  .ctaButton {
+    padding: 10px 20px;
+    font-size: 0.6rem;
+  }
+
+  .subtitle {
+    font-size: 0.72rem;
+    padding: 0 20px;
+  }
+
+  .subtitleLayer {
+    bottom: 22%;
+  }
+}
