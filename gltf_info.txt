@@ -1,0 +1,95 @@
+MATERIALS:
+[0] Moto_Couro
+[1] Moto_Cromado
+[2] Moto_Espelhos
+[3] Moto_Freio_Disco
+[4] Moto_Metal_Preto
+[5] Moto_Pintura
+[6] Moto_Plastico
+[7] Moto_Refletor_Farol
+[8] Moto_Refletor_Farol_1
+[9] Moto_Refletor_Lanterna
+[10] Moto_Refletor_Lanterna_1
+[11] Moto_Roda_1
+[12] Moto_Vidro_Laranja
+[13] Moto_Vidros
+[14] Moto_Vidros_1
+[15] Moto_Vidros_Vermelhos
+
+MESHES:
+[0] Object_0
+  Primitive 0 - Material Index: 0
+[1] Object_1
+  Primitive 0 - Material Index: 3
+[2] Object_2
+  Primitive 0 - Material Index: 7
+[3] Object_3
+  Primitive 0 - Material Index: 13
+[4] Object_4
+  Primitive 0 - Material Index: 1
+[5] Object_5
+  Primitive 0 - Material Index: 2
+[6] Object_6
+  Primitive 0 - Material Index: 8
+[7] Object_7
+  Primitive 0 - Material Index: 9
+[8] Object_8
+  Primitive 0 - Material Index: 10
+[9] Object_9
+  Primitive 0 - Material Index: 12
+[10] Object_10
+  Primitive 0 - Material Index: 14
+[11] Object_11
+  Primitive 0 - Material Index: 15
+[12] Object_12
+  Primitive 0 - Material Index: 4
+[13] Object_13
+  Primitive 0 - Material Index: 4
+[14] Object_14
+  Primitive 0 - Material Index: 4
+[15] Object_15
+  Primitive 0 - Material Index: 4
+[16] Object_16
+  Primitive 0 - Material Index: 4
+[17] Object_17
+  Primitive 0 - Material Index: 5
+[18] Object_18
+  Primitive 0 - Material Index: 5
+[19] Object_19
+  Primitive 0 - Material Index: 5
+[20] Object_20
+  Primitive 0 - Material Index: 6
+[21] Object_21
+  Primitive 0 - Material Index: 6
+[22] Object_22
+  Primitive 0 - Material Index: 6
+[23] Object_23
+  Primitive 0 - Material Index: 6
+[24] Object_24
+  Primitive 0 - Material Index: 6
+[25] Object_25
+  Primitive 0 - Material Index: 6
+[26] Object_26
+  Primitive 0 - Material Index: 6
+[27] Object_27
+  Primitive 0 - Material Index: 6
+[28] Object_28
+  Primitive 0 - Material Index: 6
+[29] Object_29
+  Primitive 0 - Material Index: 6
+[30] Object_30
+  Primitive 0 - Material Index: 6
+[31] Object_31
+  Primitive 0 - Material Index: 11
+[32] Object_32
+  Primitive 0 - Material Index: 11
+[33] Object_33
+  Primitive 0 - Material Index: 11
+[34] Object_34
+  Primitive 0 - Material Index: 11
+[35] Object_35
+  Primitive 0 - Material Index: 11
+[36] Object_36
+  Primitive 0 - Material Index: 11
+[37] Object_37
+  Primitive 0 - Material Index: 11
