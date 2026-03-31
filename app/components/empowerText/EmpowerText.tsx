@@ -60,7 +60,7 @@ export default function EmpowerText({
       rotateX: 0,
       scale: 1,
       transition: {
-        type: "spring",
+        type: "spring" as const,
         damping: 12,
         stiffness: 100,
         mass: 1,
@@ -75,7 +75,7 @@ export default function EmpowerText({
       transition: {
         duration: 2,
         delay: 1.2,
-        ease: "easeInOut",
+        ease: "easeInOut" as const,
         repeat: Infinity,
         repeatDelay: 4,
       },
